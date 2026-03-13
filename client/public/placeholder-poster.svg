@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="Poster placeholder">
+  <rect width="400" height="600" fill="#1e293b"/>
+  <text x="200" y="300" font-size="28" text-anchor="middle" fill="#94a3b8" font-family="Arial, sans-serif">Poster</text>
+  <text x="200" y="340" font-size="16" text-anchor="middle" fill="#64748b" font-family="Arial, sans-serif">Unavailable</text>
+</svg>
